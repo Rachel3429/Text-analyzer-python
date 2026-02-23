@@ -1,0 +1,13 @@
+What Is Artificial Intelligence?
+
+Artificial intelligence (AI) refers to computer systems capable of performing complex tasks that historically only a human could do, such as reasoning, making decisions, or solving problems.
+
+Today, the term "AI" describes a wide range of technologies that power many of the services and goods we use every day - from apps that recommend TV shows to chatbots that provide customer support in real time. But do all of these really qualify as artificial intelligence as most of us envision it? And if not, then why do we use the term so often?
+
+In this article, you will learn more about artificial intelligence, what it does, and the different types of it. In the end, you will also learn about some of its benefits and dangers and explore flexible courses that can help you expand your knowledge of AI even further.
+
+Artificial intelligence (AI) is the theory and development of computer systems capable of performing tasks that historically required human intelligence, such as recognizing speech, making decisions, and identifying patterns. AI is an umbrella term that encompasses a wide variety of technologies, including machine learning, deep learning, and natural language processing (NLP).
+
+Although the term is commonly used to describe a range of different technologies in use today, many disagree on whether these actually constitute artificial intelligence. Instead, some argue that much of the technology used in the real world today constitutes highly advanced machine learning that is simply a first step towards true artificial intelligence, or "general artificial intelligence" (GAI).
+
+Yet, despite the many philosophical disagreements over whether "true" intelligent machines actually exist, when most people use the term AI today, they are referring to a suite of machine learning powered technologies, such as Chat GPT or computer vision, that enable machines to perform tasks that previously only humans could do like generating written content, steering a car, or analyzing data.

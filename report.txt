@@ -1,0 +1,11 @@
+---------------------Text Analysis Report---------------------
+Words: 312
+Sentences: 10
+Paragraphs: 6
+
+Top 5 Common Words:
+artificial - 7
+term - 5
+or - 4
+use - 4
+intelligence - 3
